@@ -1,0 +1,41 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* ----------------------------------------------------------------
+    A. NHẬP FONT TÙY CHỈNH (VÍ DỤ: INTER)
+    Bạn cần thay thế URL này bằng font bạn muốn sử dụng
+---------------------------------------------------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+
+/* ----------------------------------------------------------------
+    B. CÁC TÙY CHỈNH CHUNG (Áp dụng font mới)
+---------------------------------------------------------------- */
+
+:root {
+    /* Áp dụng font Inter cho toàn bộ hệ thống Filament */
+    --font-sans: 'Inter', sans-serif;
+}
+
+/* Ẩn thanh cuộn trên các thiết bị hoặc khu vực không cần thiết */
+.filament-admin-panel-sidebar-header {
+    /* Ví dụ: Tăng kích thước logo nếu cần */
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+/* Tùy chỉnh nhỏ cho các bảng biểu nếu cần */
+.filament-tables-table {
+    border-collapse: separate;
+    border-spacing: 0 0.5rem; /* Khoảng cách giữa các dòng */
+}
+
+/* CÁC TÙY CHỈNH DÀNH CHO LOGO/BRANDING */
+/* Nếu bạn muốn thay đổi màu nền của thanh sidebar, hãy chỉnh sửa ở đây */
+/*
+.filament-main-sidebar {
+    background-color: #f7f7f7;
+}
+*/
